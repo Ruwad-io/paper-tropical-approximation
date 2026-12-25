@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/tropical-approximation. This repository is kept as a read-only archive.
+
 # Thresholds for approximating spanning trees and matchings with tropical circuits
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
